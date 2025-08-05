@@ -1,0 +1,4 @@
+I will provide my circuit diagram and the positions of each serial port to everyone.
+For example, on my singlechip, you can press s2 to change what temporal position.
+Press s3 to increase time, press s4 to reduce time.
+And, presss s5 to confirm the time you have set.

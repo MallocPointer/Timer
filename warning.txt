@@ -1,0 +1,3 @@
+That  hex document is specifically for the following chips.
+STC89C52 or AT89C52
+LED1602
